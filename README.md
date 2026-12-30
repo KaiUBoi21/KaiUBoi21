@@ -36,3 +36,7 @@ I build hardware-software tooling: simulators, solvers, and EDA tools, each chec
 | Controls and estimation | Model predictive control, LQR, extended Kalman filters, NumPy |
 | Hardware and EDA | KiCad, Specctra DSN/SES, SPICE, design rule checking |
 | Web and tooling | TypeScript, React, Python, SQLite, GitHub Actions |
+
+## Links
+
+[LinkedIn](https://www.linkedin.com/in/kai-liu-08a619322/) · [kai.michael.liu@gmail.com](mailto:kai.michael.liu@gmail.com)
